@@ -1,0 +1,284 @@
+.presentations-page {
+  min-height: 100vh;
+}
+
+.presentations-header {
+  border-bottom: 1px solid rgba(215, 221, 229, 0.9);
+}
+
+.presentations-topbar {
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.presentations-name {
+  color: var(--text);
+  font-size: 1.08rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+.presentations-name:hover,
+.presentations-name:focus-visible {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.presentations-label {
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.presentations-main {
+  padding: 64px 0 40px;
+}
+
+.presentations-intro {
+  max-width: 720px;
+  margin-bottom: 38px;
+}
+
+.presentations-eyebrow,
+.deck-venue {
+  margin: 0 0 8px;
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.presentations-intro h1 {
+  margin: 0;
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  line-height: 1.04;
+  letter-spacing: -0.045em;
+}
+
+.presentations-intro > p:last-child {
+  margin: 18px 0 0;
+  color: var(--muted);
+  font-size: 1.12rem;
+  line-height: 1.6;
+}
+
+.deck-list {
+  display: grid;
+  gap: 28px;
+}
+
+.deck-card {
+  padding: 26px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  box-shadow: var(--shadow);
+}
+
+.deck-heading {
+  margin-bottom: 18px;
+}
+
+.deck-heading h2 {
+  max-width: 800px;
+  margin: 0;
+  font-size: clamp(1.35rem, 2.5vw, 1.9rem);
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
+
+.deck-subtitle {
+  max-width: 740px;
+  margin: 8px 0 0;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.deck-link {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 13px;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.2;
+  transition:
+    background var(--interactive-duration) var(--interactive-ease),
+    transform var(--interactive-duration) var(--interactive-ease);
+}
+
+.deck-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 14px;
+}
+
+.viewer-tabs {
+  display: inline-flex;
+  padding: 4px;
+  background: var(--accent-soft);
+  border: 1px solid rgba(79, 107, 145, 0.14);
+  border-radius: 999px;
+}
+
+.viewer-tab {
+  padding: 7px 14px;
+  color: var(--muted);
+  background: transparent;
+  border: 0;
+  border-radius: 999px;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: pointer;
+  transition:
+    color var(--interactive-duration) var(--interactive-ease),
+    background var(--interactive-duration) var(--interactive-ease),
+    box-shadow var(--interactive-duration) var(--interactive-ease);
+}
+
+.viewer-tab[aria-selected="true"] {
+  color: var(--accent);
+  background: var(--panel);
+  box-shadow: 0 2px 8px rgba(52, 68, 92, 0.12);
+}
+
+.viewer-tab:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.deck-actions {
+  flex: 0 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 9px;
+}
+
+.deck-link-secondary {
+  color: var(--muted);
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+
+.deck-link:hover,
+.deck-link:focus-visible {
+  background: var(--accent-strong-soft);
+  text-decoration: none;
+  transform: translateY(var(--interactive-lift));
+}
+
+.deck-frame {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  background: #edf0f4;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+.deck-frame[hidden] {
+  display: none;
+}
+
+.deck-frame-slides {
+  aspect-ratio: 16 / 9;
+}
+
+.deck-frame-paper {
+  height: min(72vh, 760px);
+  min-height: 560px;
+}
+
+.deck-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.presentations-footer {
+  margin-top: 38px;
+  padding-top: 18px;
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+  font-size: 0.9rem;
+}
+
+.presentations-footer p {
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  .presentations-topbar {
+    min-height: 62px;
+  }
+
+  .presentations-label {
+    font-size: 0.76rem;
+  }
+
+  .presentations-main {
+    padding-top: 42px;
+  }
+
+  .presentations-intro {
+    margin-bottom: 28px;
+  }
+
+  .deck-card {
+    padding: 16px;
+    border-radius: 18px;
+  }
+
+  .deck-link {
+    margin-top: 0;
+  }
+
+  .deck-controls {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .deck-actions {
+    justify-content: flex-start;
+  }
+
+  .deck-frame-paper {
+    height: 68vh;
+    min-height: 480px;
+  }
+
+  .deck-frame {
+    border-radius: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .presentations-label {
+    display: none;
+  }
+
+  .presentations-main {
+    padding-top: 32px;
+  }
+
+  .deck-card {
+    padding: 12px;
+  }
+}
